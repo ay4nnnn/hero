@@ -1,0 +1,17 @@
+html, body{
+    height: 100%;
+}
+
+.hero1{
+    height: 100%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLTw_eyXCrEGF7J51PldUG1zMtUZG0IdjKag&s);
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.hero2{
+    height: 100%;
+    background-image: radial-gradient(circle, yellow, black);
+    color: white;
+}
